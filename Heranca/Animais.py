@@ -30,11 +30,3 @@ class Peixe(Animais):
     def emitir_sons(self):
         print(f"{self.nome} tem {self.idade} aninhos e está falando 'blub, blub, blub'")
         
-g1 = Gato("Kenguinha", 3)
-g1.emitir_sons()
-
-c1 = Cachorro("Totó", 5)
-c1.emitir_sons()
-
-p1 = Peixe("Peixonauta", 1)
-p1.emitir_sons()
