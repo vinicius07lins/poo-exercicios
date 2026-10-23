@@ -19,7 +19,4 @@ class Aluno:
         
         else: 
             print("Reprovado!")
-            
-aluno1=Aluno("Vinicius", 7,8,9)
-aluno1.calcular_media()
-aluno1.Verificar_aprovacao()
+
